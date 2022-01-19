@@ -19,7 +19,7 @@ Toutefois, cette reprise comporte plusieurs différences :
 
 Migration du plugin en version 3.0.0 (GLPI 9.5.0 ou 9.5.1) :
 
--> si vous utilisez le champ **associable à un ticket**, la migration n'est pas possible, il faut attendre la version 9.5.2 de GLPI et la version 3.1.0 du plugin
+-> si vous utilisez le champ "associable à un ticket", la migration n'est pas possible, il faut attendre la version 9.5.2 de GLPI et la version 3.1.0 du plugin
 
 -> si vous n'utilisez pas ce champ, la migration de vos données est effectuée automatiquement dans les tables du coeur.
 
